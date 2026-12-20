@@ -1,0 +1,10 @@
+{"id": "m041", "text": "Flight cancelled because of ice. What are my options for getting to Detroit today?", "intent": "rebook", "event": "storm-elka"}
+{"id": "m042", "text": "I want my money back for the flight that never took off.", "intent": "refund", "event": "storm-elka"}
+{"id": "m043", "text": "Bag arrived soaked and everything inside is ruined. How do I claim compensation?", "intent": "baggage", "event": "storm-elka"}
+{"id": "m044", "text": "Will the storm affect flights on Wednesday too?", "intent": "other", "event": "storm-elka"}
+{"id": "m045", "text": "Please switch me to the 9pm departure, my 3pm was cancelled.", "intent": "rebook", "event": "storm-elka"}
+{"id": "m046", "text": "I changed flights but my suitcase went on the original one. How do I get it back?", "intent": "baggage", "event": "storm-elka"}
+{"id": "m047", "text": "Refund status? It's been ten days since the cancellation.", "intent": "refund", "event": "storm-elka"}
+{"id": "m048", "text": "Can I fly into Cleveland instead and keep the same ticket?", "intent": "rebook", "event": "storm-elka"}
+{"id": "m049", "text": "Do you have a number for hotel assistance during the storm?", "intent": "other", "event": "storm-elka"}
+{"id": "m050", "text": "Carry-on was forced to be checked at the gate and now it's missing.", "intent": "baggage", "event": "storm-elka"}

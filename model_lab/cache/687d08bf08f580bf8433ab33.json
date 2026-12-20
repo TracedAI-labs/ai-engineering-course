@@ -1,0 +1,5 @@
+{
+  "reply": "I can't see live weather, flight schedules, or the storm you're referring to, so I can't say for certain what will happen on Wednesday.\n\nTo get a reliable answer, you could:\n\n- **Check your airline's app or website.** They post flight status and any weather waivers or cancellations, often with rebooking options.\n- **Look at the National Weather Service** (weather.gov in the US) or your country's equivalent for the storm's forecast timing and track.\n- **Use a flight tracker** like FlightAware or Flightradar24 to see whether flights are being delayed or canceled at your airport.\n- **Call the airline directly** if you're worried about a specific flight.\n\nIf you tell me the storm's expected timing, your departure and destination airports, and your airline, I can help you work out what to watch for and what to do if your flight is affected.",
+  "input_tokens": 23,
+  "output_tokens": 264
+}

@@ -1,0 +1,5 @@
+{
+  "reply": "I'm sorry your 3pm was cancelled. I can't make changes to bookings, though, since I don't have access to any airline, train, or travel reservation system here.\n\nTo get the 9pm departure, you could:\n\n- **Contact the carrier directly.** Use the airline's app or website, or call the number on your ticket or confirmation. Since the original flight was cancelled by the operator, you're usually entitled to a free rebooking or a refund, and you may not owe any change fee.\n- **Check your confirmation email** for a \"manage booking\" or \"change flight\" link.\n- **Ask at the airport desk** if you're already there. Agents can rebook you on the spot.\n\nIf you tell me the airline or booking platform and your confirmation number (leave out any payment details), I can help you draft a message to the carrier or work out what to ask for, such as a rebooking, a refund, or compensation for the cancellation.",
+  "input_tokens": 31,
+  "output_tokens": 288
+}

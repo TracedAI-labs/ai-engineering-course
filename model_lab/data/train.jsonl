@@ -1,0 +1,34 @@
+{"id": "m001", "text": "My flight to Denver got cancelled because of the storm. Can you put me on the next one out tomorrow morning?", "intent": "rebook", "event": "storm-alder"}
+{"id": "m002", "text": "I don't want to travel anymore after the cancellation. Please refund my ticket to the original card.", "intent": "refund", "event": "storm-alder"}
+{"id": "m003", "text": "My suitcase never showed up on the carousel in Portland. Who do I talk to?", "intent": "baggage", "event": "storm-alder"}
+{"id": "m004", "text": "Booking [CODE] - the 6:40 to Chicago was scrapped. I need to be rebooked on anything today.", "intent": "rebook", "event": "storm-alder"}
+{"id": "m005", "text": "Is the lounge at gate B open during the weather delay?", "intent": "other", "event": "storm-alder"}
+{"id": "m006", "text": "How long does a refund take to show up after a storm cancellation?", "intent": "refund", "event": "storm-alder"}
+{"id": "m007", "text": "The bag came back with a broken wheel and a torn handle. How do I file a damage claim?", "intent": "baggage", "event": "storm-alder"}
+{"id": "m008", "text": "Can I switch to a later flight tonight? The roads to the airport are closed.", "intent": "rebook", "event": "storm-alder"}
+{"id": "m009", "text": "Do you offer meal vouchers while we wait for the storm to pass?", "intent": "other", "event": "storm-alder"}
+{"id": "m010", "text": "Missed my connection in Denver thanks to the delay. Need a new connecting flight to Boise.", "intent": "rebook", "event": "storm-alder"}
+{"id": "m011", "text": "My flight was cancelled due to the storm and I would like a full refund please.", "intent": "refund", "event": "storm-brisa"}
+{"id": "m014", "text": "Please move me to Friday's flight to Austin, the storm wiped out today's schedule.", "intent": "rebook", "event": "storm-brisa"}
+{"id": "m015", "text": "I landed in Austin but my checked bag is still in Dallas apparently. When will it arrive?", "intent": "baggage", "event": "storm-brisa"}
+{"id": "m016", "text": "Can I bring my cat in the cabin on the new flight?", "intent": "other", "event": "storm-brisa"}
+{"id": "m017", "text": "Ref [CODE]. Flight cancelled twice now. Just get me to Tampa by Sunday.", "intent": "rebook", "event": "storm-brisa"}
+{"id": "m018", "text": "Lost luggage report: black duffel, tag ending 4471, last seen at check-in.", "intent": "baggage", "event": "storm-brisa"}
+{"id": "m019", "text": "I was charged a change fee even though you cancelled the flight. I want that fee refunded.", "intent": "refund", "event": "storm-brisa"}
+{"id": "m020", "text": "How many loyalty points do I earn for this trip?", "intent": "other", "event": "storm-brisa"}
+{"id": "m022", "text": "My bag was delayed two days. Can I be reimbursed for the clothes I had to buy?", "intent": "baggage", "event": "storm-corvo"}
+{"id": "m023", "text": "Cancel my trip and send the money back. Booking code [CODE].", "intent": "refund", "event": "storm-corvo"}
+{"id": "m024", "text": "Is there any way to get on a morning flight instead? My afternoon one is delayed five hours.", "intent": "rebook", "event": "storm-corvo"}
+{"id": "m025", "text": "Thank you to the gate agent in Seattle, she was wonderful during the chaos.", "intent": "other", "event": "storm-corvo"}
+{"id": "m026", "text": "I'd rather have a refund than a travel credit. Is that possible?", "intent": "refund", "event": "storm-corvo"}
+{"id": "m027", "text": "Stroller was gate-checked and didn't come out at arrival. Please help.", "intent": "baggage", "event": "storm-corvo"}
+{"id": "m028", "text": "Change my flight to next week. The storm makes this weekend impossible.", "intent": "rebook", "event": "storm-corvo"}
+{"id": "m021", "text": "Need to rebook, the storm grounded everything out of Seattle. Earliest seat to Phoenix please.", "intent": "rebook", "event": "storm-corvo"}
+{"id": "m031", "text": "Where is my luggage? Tracking says it's still in Minneapolis.", "intent": "baggage", "event": "storm-delphi"}
+{"id": "m032", "text": "My flight to Boston got cancelled. Put me on the first available tomorrow.", "intent": "rebook", "event": "storm-delphi"}
+{"id": "m035", "text": "[CODE] here. I need a different routing, anything that avoids Minneapolis.", "intent": "rebook", "event": "storm-delphi"}
+{"id": "m036", "text": "The airline lost my golf clubs. I need them by Thursday.", "intent": "baggage", "event": "storm-delphi"}
+{"id": "m037", "text": "You refunded the fare but not the seat upgrade I paid for. Please fix.", "intent": "refund", "event": "storm-delphi"}
+{"id": "m038", "text": "Can I get a letter confirming the delay for my travel insurance?", "intent": "other", "event": "storm-delphi"}
+{"id": "m039", "text": "Stuck at the airport overnight. Can you rebook me and my two kids together?", "intent": "rebook", "event": "storm-delphi"}
+{"id": "m033", "text": "Requesting a refund for the cancelled leg of my round trip.", "intent": "refund", "event": "storm-delphi"}

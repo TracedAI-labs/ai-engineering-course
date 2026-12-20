@@ -1,0 +1,13 @@
+{
+  "data_version": 12,
+  "fare_rules_version": 4,
+  "split": "event",
+  "counts": {
+    "train": 34,
+    "eval": 10
+  },
+  "sha256": {
+    "train": "221f2e4930ac6bd812aa9ca2709faee752f2ac3c41a230bbe25e417da1084a3d",
+    "eval": "4c6e13cba8950394956c56f10dc58b4b130f149c10454d0b033ec6669ce6764b"
+  }
+}
