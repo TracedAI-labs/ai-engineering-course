@@ -42,3 +42,7 @@ Never commit your key. The model is set in one place, `app/settings.py` (`claude
 - **It is teaching code**, not a production system: data lives in memory and there is no real booking system behind it.
 
 Versions used in the video: Python 3.14.3, langgraph 1.3.5, langchain 1.7.0, langchain-anthropic 1.9.1, mcp 2.4.0, numpy 2.5.5, torch 2.16.0, opentelemetry-sdk 1.46.2, pytest 9.2.0.
+
+## Licence
+
+[MIT](LICENSE). You can use, change and share this code as long as you keep the copyright notice.
